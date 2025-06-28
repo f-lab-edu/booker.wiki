@@ -45,16 +45,10 @@ Oracle JDK, OpenJDK, Amazon Corretto...
 
 # **[구현]**
 Amazon Corretto 17 LTS 설치  
-```
-~/Documents/booker main*
-base ❯ java -version                                             
-openjdk version "17.0.15" 2025-04-15 LTS
-OpenJDK Runtime Environment Corretto-17.0.15.6.1 (build 17.0.15+6-LTS)
-OpenJDK 64-Bit Server VM Corretto-17.0.15.6.1 (build 17.0.15+6-LTS, mixed mode, sharing)
-```
+<img width="528" alt="OpenJDK_CORRETTO_INSTALL" src="https://github.com/user-attachments/assets/ca9f2b3f-1fd4-4283-8403-a461005fd0a4" />
 
 
-<br><br><br><br>
+<br><br>
 
 # **[개념학습] JDK 종류 및 선택 기준**
 ## 히스토리
